@@ -109,6 +109,7 @@ I use AI tools as part of my everyday engineering workflow to move from idea to 
 |---|---|---|
 | ❤️ [ECG Denoising with LS + Extended Kalman Filter](https://github.com/LuchithaP/ECG-denoising-using-Kalman-Filtering) | Removes EMG noise and baseline wander from ECG by fitting a 5-Gaussian beat model (Levenberg–Marquardt), estimating noise variance by maximum likelihood, then running an EKF/RTS smoother; compared against band-pass and wavelet denoising on PhysioNet data | MATLAB |
 | 📉 [ECG Denoising with EMD + Adaptive Filters](https://github.com/LuchithaP/EMD_for_ECG) | Full reproduction of Dai & Bai, *Denoising ECG by Adaptive Filter with Empirical Mode Decomposition*, on the MIT-BIH database: IMF selection, filter tuning and figure-by-figure comparison with the paper | Python · SciPy · WFDB |
+| 🏆 [g.tec Spring School 2026 · BCI Global Hackathon](https://github.com/LuchithaP/Hackathon) | Team entry decoding left- vs right-hand motor imagery from the EEG of stroke patients in BCI-driven FES rehabilitation. Compared 8 pipelines (CSP+LDA, TVLDA, MDRM, FgMDRM, tangent-space LDA and more); our filter-bank Riemannian tangent-space + LDA reached **93.7 %** mean test accuracy, above the reference CSP+LDA (81.6 %) and PCA+TVLDA (92.2 %) pipelines | Python · MNE · pyRiemann |
 | 👁️ [SSVEP EEG Classification](https://github.com/LuchithaP/SSVEP) | Finds which flicker frequency a subject is looking at on the Nakanishi 12-class SSVEP dataset, comparing FFT, CCA and filter-bank CCA | Python · MNE · scikit-learn |
 
 ### 🤖 Machine learning & deep learning
@@ -131,7 +132,6 @@ I use AI tools as part of my everyday engineering workflow to move from idea to 
 <summary><b>More projects</b></summary>
 
 - 🖼️ [Vision-Sem-7](https://github.com/LuchithaP/Vision-Sem-7): deep learning from first principles on CIFAR-10: hand-written backpropagation, custom optimizers, and CNNs with batch norm, residual connections and regularisation (cutout, mixup, weight decay)
-- 🧠 [Hackathon](https://github.com/LuchithaP/Hackathon): EEG decoding on a stroke-rehabilitation dataset with Riemannian-geometry classifiers (MDRM, FgMDRM, filter-bank TS-LDA)
 - ⌚ [Portable & Wearable Stress Monitoring Device](https://github.com/LuchithaP/Portable-and-Wearable-Stress-Monitoring-Device): ESP12E wearable that estimates stress from GSR, skin temperature, heart rate and SpO₂
 - 💪 [EMG-based Strength Indicator](https://github.com/LuchithaP/EMG-based-Strength-Indicator): analog EMG front-end (INA128, Sallen-Key filters, precision rectifier) driving an LED strength bar
 - 💊 [MediBox](https://github.com/LuchithaP/MediBox): ESP32 smart medicine box with alarms, environment sensing and MQTT remote configuration
