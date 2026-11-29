@@ -19,7 +19,7 @@
 
 I'm a Biomedical Engineering undergraduate at the **University of Moratuwa, Sri Lanka**. My work sits at the meeting point of **biosignals**, **machine learning / deep learning** and **genomics**: getting clean, meaningful information out of noisy biological data and turning it into models that can support diagnosis.
 
-> 🔭 **Currently working on:** **Few-Shot Class-Incremental Learning (FSCIL)**: deep models that learn new classes from only a few examples without forgetting the ones they already know.
+> 🔭 **Currently working on:** **Few-Shot Class-Incremental Learning (FSCIL)**: deep models that learn new classes from only a few examples without forgetting the ones they already know. Latest: a full reproduction of [PriViLege (CVPR 2024)](https://github.com/AkilaDissanayake/PriViLege/tree/t4-fixes).
 
 ### What I work on
 
@@ -115,6 +115,7 @@ I use AI tools as part of my everyday engineering workflow to move from idea to 
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🧩 [PriViLege Reproduction: Few-Shot Class-Incremental Learning](https://github.com/AkilaDissanayake/PriViLege/tree/t4-fixes) | Team reproduction of the CVPR 2024 paper *Pre-trained Vision and Language Transformers Are Few-Shot Incremental Learners* on CIFAR-100, CUB-200 and miniImageNet: 76 runs (5 seeds each) covering the main results, loss ablation, tuned-layer study and the CLIP variant. Main results reproduce within about 1 point; the entropy-divergence gain, the layer-depth trend and the CLIP results do not. Fixed PyTorch 2.x / pandas 2 breakages and NaN losses, added resumable checkpointing and multi-GPU cloud runs (Colab, RunPod) | Python · PyTorch · ViT · CLIP |
 | 👁️‍🗨️ [CoN-CLIP: Teaching CLIP to Understand "No"](https://github.com/LuchithaP/CoN-CLIP-Project) | Team reimplementation of the WACV 2025 paper *Learning the Power of "No": Foundation Models with Negations*: fine-tunes CLIP (ViT backbones) with a negation-aware contrastive loss on the CC-Neg dataset, then benchmarks CLIP, CoN-CLIP, BLIP and FLAVA on negation understanding (CC-Neg) and compositional reasoning (SugarCREPE) | Python · PyTorch · CLIP |
 | 🧠 [EEG-based Communication System for Paralysed Patients](https://github.com/LuchithaP/EEG-based-communication-system-for-paralysed-patients) | Non-invasive EEG system that turns brain activity into "Yes"/"No" answers for locked-in and quadriplegic patients: gold-cup electrodes, NeuroSky ThinkGear front-end, ESP32 and a 1D-CNN classifier | Python · TensorFlow · ESP32 |
 | 🫁 [PulmoAI](https://github.com/LuchithaP/PulmoAi) | COVID-19 diagnosis from lung CT scans with a CNN trained on two combined Kaggle datasets | Python · TensorFlow |
