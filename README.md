@@ -152,11 +152,11 @@ I use AI tools as part of my everyday engineering workflow to move from idea to 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=LuchithaP&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
+<!-- The activity graph and the snake below are drawn daily by .github/workflows/snake.yml. If one ever looks stuck, bump its ?v= number. -->
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LuchithaP&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/LuchithaP/LuchithaP/output/activity-graph.svg?v=1" alt="Contribution activity graph"/>
 </p>
 
-<!-- The snake below is drawn by .github/workflows/snake.yml. If it ever looks stuck, bump the ?v= number in the three links. -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuchithaP/LuchithaP/output/github-contribution-grid-snake-dark.svg?v=2"/>
