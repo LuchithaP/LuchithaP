@@ -92,6 +92,7 @@ I use AI tools as part of my everyday engineering workflow to move from idea to 
 <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+
 - 🧭 **Planning & research:** breaking an assignment or paper into steps, understanding unfamiliar methods quickly, and reading papers in depth before reproducing them
 - 💻 **AI pair-programming:** scaffolding signal-processing and ML pipelines (Python / MATLAB), refactoring notebooks into clean, reproducible scripts, and writing tests and checks
 - 🐞 **Debugging:** tracking down root causes of wrong results, numerical issues and failing code instead of patching symptoms
